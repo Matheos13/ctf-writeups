@@ -12,11 +12,12 @@ Each one covers recon, foothold, privilege escalation, and what I learned, inclu
 |---|---|---|---|---|
 | [Meow](htb/starting-point/meow.md) | HTB Starting Point | Linux | Very Easy | Telnet, blank root password |
 | [Fawn](htb/starting-point/fawn.md) | HTB Starting Point | Unix | Very Easy | FTP anonymous login, nmap scripts |
+| [Vulnerability Assessment](htb/academy/vulnerability-assessment.md) | HTB Academy | Windows / Linux | Module | Nessus, OpenVAS, credentialed scans, reporting |
 
 ## Structure
 
 ```
-htb/            Hack The Box machines (starting-point/, retired/)
+htb/            Hack The Box machines (starting-point/, retired/) and Academy module notes (academy/)
 thm/            TryHackMe rooms
 ctf/            CTF event challenges
 TEMPLATE.md     the format every writeup follows
