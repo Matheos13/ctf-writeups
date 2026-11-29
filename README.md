@@ -13,6 +13,7 @@ Each one covers recon, foothold, privilege escalation, and what I learned, inclu
 | [Meow](htb/starting-point/meow.md) | HTB Starting Point | Linux | Very Easy | Telnet, blank root password |
 | [Fawn](htb/starting-point/fawn.md) | HTB Starting Point | Unix | Very Easy | FTP anonymous login, nmap scripts |
 | [Vulnerability Assessment](htb/academy/vulnerability-assessment.md) | HTB Academy | Windows / Linux | Module | Nessus, OpenVAS, credentialed scans, reporting |
+| [File Transfers](htb/academy/file-transfers.md) | HTB Academy | Windows / Linux | Module | PowerShell, SMB, FTP, WebDAV, nc, scp, LOLBAS / GTFOBins, UA evasion |
 
 ## Structure
 
