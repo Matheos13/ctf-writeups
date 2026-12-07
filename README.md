@@ -14,6 +14,7 @@ Each one covers recon, foothold, privilege escalation, and what I learned, inclu
 | [Fawn](htb/starting-point/fawn.md) | HTB Starting Point | Unix | Very Easy | FTP anonymous login, nmap scripts |
 | [Vulnerability Assessment](htb/academy/vulnerability-assessment.md) | HTB Academy | Windows / Linux | Module | Nessus, OpenVAS, credentialed scans, reporting |
 | [File Transfers](htb/academy/file-transfers.md) | HTB Academy | Windows / Linux | Module | PowerShell, SMB, FTP, WebDAV, nc, scp, LOLBAS / GTFOBins, UA evasion |
+| [Shells & Payloads](htb/academy/shells-and-payloads.md) | HTB Academy | Windows / Linux | Module | Reverse/bind shells, msfvenom, web shells, Tomcat WAR deploy, upload bypass, EternalBlue, TTY upgrades |
 
 ## Structure
 
