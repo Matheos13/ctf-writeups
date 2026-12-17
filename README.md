@@ -15,6 +15,7 @@ Each one covers recon, foothold, privilege escalation, and what I learned, inclu
 | [Vulnerability Assessment](htb/academy/vulnerability-assessment.md) | HTB Academy | Windows / Linux | Module | Nessus, OpenVAS, credentialed scans, reporting |
 | [File Transfers](htb/academy/file-transfers.md) | HTB Academy | Windows / Linux | Module | PowerShell, SMB, FTP, WebDAV, nc, scp, LOLBAS / GTFOBins, UA evasion |
 | [Shells & Payloads](htb/academy/shells-and-payloads.md) | HTB Academy | Windows / Linux | Module | Reverse/bind shells, msfvenom, web shells, Tomcat WAR deploy, upload bypass, EternalBlue, TTY upgrades |
+| [Using the Metasploit Framework](htb/academy/using-the-metasploit-framework.md) | HTB Academy | Windows / Linux | Module | Importing/porting modules, msfvenom, multi/handler, Local Exploit Suggester, local privesc, IDS/IPS/AV evasion, MSF6 |
 
 ## Structure
 
